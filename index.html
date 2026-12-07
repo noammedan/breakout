@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>שובר לבנים</title>
+  <meta name="description" content="משחק שובר לבנים בדפדפן: פצצות, קומבו וחנות שדרוגים">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧱</text></svg>">
+  <link rel="stylesheet" href="breakout.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>שובר לבנים</h1>
+      <div class="stats">ניקוד: <strong id="score">0</strong> · 🪙 <strong id="coins">0</strong> · חיים: <strong id="lives">3</strong></div>
+      <div class="buttons">
+        <button id="mute" type="button" title="שתיקה (M)">🔊</button>
+        <button id="open-shop" type="button" title="חנות (S)">🛒</button>
+        <button id="pause" type="button" title="השהיה (P)">⏸</button>
+      </div>
+    </header>
+    <canvas id="game" width="480" height="600"></canvas>
+    <p>מזיזים את המחבט בעכבר, באצבע או בחיצים. לחיצה או רווח משגרים את הכדור. S לחנות, P להשהיה, M לשתיקה. שלוש לבנים או יותר בפחות מ-3 שניות הן קומבו, והניקוד מוכפל. 💣 הורסת 3×3 לבנים, ⚡ פצצת מגה: המשחק נעצר ואתם בוחרים מה לפוצץ (מקשים 1-4). 💰 פצצת זהב: הורסת פלוס של 5 לבנים ונותנת 5 מטבעות.</p>
+  </main>
+
+  <div id="mega-screen" hidden>
+    <div class="panel">
+      <h2>⚡ פצצת מגה! מה לפוצץ?</h2>
+      <div id="mega-options"></div>
+    </div>
+  </div>
+
+  <div id="shop-screen" hidden>
+    <div class="panel">
+      <div class="shop-head">
+        <h2>חנות</h2>
+        <span>🪙 <strong id="shop-coins">0</strong></span>
+        <button id="close-shop" type="button" title="סגירה (S)">✕</button>
+      </div>
+      <ul id="shop-list"></ul>
+    </div>
+  </div>
+  <script src="breakout.js"></script>
+</body>
+</html>
